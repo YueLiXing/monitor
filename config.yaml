@@ -1,0 +1,10 @@
+stocks:
+  - sh600690   # 海尔智家
+  - sh600600   # 青岛啤酒
+
+strategy:
+  name: ma5_break
+  threshold: 0.02    # 当前价 > MA5 * (1 + threshold) 触发
+  ma_period: 5
+
+interval: 120        # 查询间隔（秒）
